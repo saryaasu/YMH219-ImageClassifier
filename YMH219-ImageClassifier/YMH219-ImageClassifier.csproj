@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>YMH219_ImageClassifier</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.ML" Version="6.0.0" />
+		<PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
+		<PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.14.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Folder Include="dataset\Cam\" />
+	  <Folder Include="dataset\Kagit\" />
+	  <Folder Include="dataset\Plastik\" />
+	</ItemGroup>
+	
+</Project>
