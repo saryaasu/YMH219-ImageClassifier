@@ -19,6 +19,7 @@
 	  <Folder Include="dataset\Cam\" />
 	  <Folder Include="dataset\Kagit\" />
 	  <Folder Include="dataset\Plastik\" />
+	  <Folder Include="screanshot\" />
 	</ItemGroup>
 	
 </Project>
